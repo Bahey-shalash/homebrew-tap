@@ -1,6 +1,6 @@
 cask "openconnection" do
-  version "0.1.1,29980026"
-  sha256 "a3382c3e6e0ed92f495539e8efe10dcc19ba93b754d52a78ad5da41fa0675eb0"
+  version "0.1.2,29980346"
+  sha256 "ea49fe4e1a3838cddd33739ebb5495c4c09ac5d5ef8be6d6bd804fb0de8d4f04"
 
   url "https://github.com/Bahey-shalash/OpenConnection/releases/download/v#{version.csv.first}/OpenConnection-#{version.csv.first}-#{version.csv.second}.zip"
   name "OpenConnection"
